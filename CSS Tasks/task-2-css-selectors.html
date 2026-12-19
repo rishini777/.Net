@@ -1,0 +1,354 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Information</title>
+
+    <style>
+
+        /* 1. Universal Selector */
+
+        * {
+            font-family: Arial, sans-serif;
+        }
+
+
+        /* 2. Element Selector */
+
+        p {
+            color: darkblue;
+            font-size: 16px;
+        }
+
+
+        /* 3. ID Selector */
+
+        #heading {
+            color: darkred;
+            text-align: center;
+            text-decoration: underline;
+        }
+
+
+        /* 4. Class Selector */
+
+        .course {
+            color: green;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+
+        /* 5. Grouping Selector */
+
+        h1, h2 {
+            background-color: lightcyan;
+        }
+
+
+        /* 6. Descendant Selector */
+
+        div p {
+            color: purple;
+            background-color: lightyellow;
+        }
+
+
+        /* 7. Child Selector */
+
+        div > p {
+            border: 2px solid orange;
+            padding: 10px;
+        }
+
+
+        /* 8. Adjacent Sibling Selector */
+
+        h2 + p {
+            color: red;
+            font-weight: bold;
+        }
+
+
+        /* 9. General Sibling Selector */
+
+        h3 ~ p {
+            color: darkgreen;
+            text-decoration: underline;
+        }
+
+
+        /* 10. Attribute Selector */
+
+        input[type="text"] {
+            background-color: lightblue;
+            border: 2px solid blue;
+            padding: 8px;
+        }
+
+
+        /* 11. Pseudo-class Selectors */
+
+
+        /* Hover Selector */
+
+        button:hover {
+            background-color: brown;
+            color: white;
+            cursor: pointer;
+        }
+
+
+        /* Focus Selector */
+
+        input:focus {
+            background-color: lightyellow;
+            color: brown;
+            font-weight: bold;
+        }
+
+
+        /* First Child Selector */
+
+        li:first-child {
+            background-color: lightgreen;
+        }
+
+
+        /* Last Child Selector */
+
+        li:last-child {
+            background-color: lightpink;
+        }
+
+
+        /* Nth Child Selector */
+
+        li:nth-child(2) {
+            background-color: lightblue;
+        }
+
+
+        /* 12. Pseudo-elements */
+
+
+        /* First Letter */
+
+        .description::first-letter {
+            color: red;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+
+        /* First Line */
+
+        .description::first-line {
+            text-decoration: underline;
+        }
+
+
+        /* Before */
+
+        .course::before {
+            content: "★ ";
+            color: orange;
+        }
+
+
+        /* After */
+
+        .course::after {
+            content: " ✔";
+            color: green;
+        }
+
+
+        /* Additional Styling */
+
+        body {
+            background-color: aliceblue;
+            padding: 20px;
+        }
+
+        .box {
+            border: 2px solid gray;
+            padding: 15px;
+            margin: 15px;
+            background-color: white;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+    <h1 id="heading">College Course Information</h1>
+
+    <hr>
+
+
+    <!-- Course Description -->
+
+    <h2>About Our Courses</h2>
+
+    <p class="description">
+        Our college provides various technical courses
+        to improve students' programming and development skills.
+        Students can select courses based on their interests.
+    </p>
+
+
+    <hr>
+
+
+    <!-- Descendant and Child Selectors -->
+
+    <h2>Available Courses</h2>
+
+    <div class="box">
+
+        <p>This is the first paragraph inside div.</p>
+
+        <p>This is the second paragraph inside div.</p>
+
+        <section>
+
+            <p>This paragraph is inside section which is
+            inside div.</p>
+
+        </section>
+
+    </div>
+
+
+    <hr>
+
+
+    <!-- Course List -->
+
+    <h2>Course List</h2>
+
+    <ul>
+
+        <li class="course">HTML and CSS</li>
+
+        <li class="course">Java Programming</li>
+
+        <li class="course">Python Programming</li>
+
+        <li class="course">JavaScript</li>
+
+        <li class="course">Data Structures</li>
+
+    </ul>
+
+
+    <hr>
+
+
+    <!-- Adjacent Sibling Selector -->
+
+    <h2>Student Details</h2>
+
+    <p>Student Name: Rishini</p>
+
+    <p>Department: Computer Science and Engineering</p>
+
+    <p>Qualification: B.Tech</p>
+
+
+    <hr>
+
+
+    <!-- General Sibling Selector -->
+
+    <h3>Course Information</h3>
+
+    <p>HTML and CSS - 2 Months</p>
+
+    <p>Java Programming - 3 Months</p>
+
+    <p>Python Programming - 3 Months</p>
+
+
+    <hr>
+
+
+    <!-- Registration Form -->
+
+    <h2>Student Registration</h2>
+
+    <form>
+
+        <label>Student Name:</label>
+
+        <input type="text" placeholder="Enter your name">
+
+        <br><br>
+
+
+        <label>Email:</label>
+
+        <input type="email" placeholder="Enter your email">
+
+        <br><br>
+
+
+        <label>Phone Number:</label>
+
+        <input type="text" placeholder="Enter phone number">
+
+        <br><br>
+
+
+        <label>Select Course:</label>
+
+        <select>
+
+            <option>Choose Course</option>
+
+            <option>HTML and CSS</option>
+
+            <option>Java</option>
+
+            <option>Python</option>
+
+            <option>JavaScript</option>
+
+        </select>
+
+        <br><br>
+
+
+        <button type="submit">Register</button>
+
+        <button type="reset">Clear Form</button>
+
+    </form>
+
+
+    <hr>
+
+
+    <!-- Links -->
+
+    <h2>Useful Links</h2>
+
+    <p>
+        Visit
+        <a href="https://www.w3schools.com/css/">
+            CSS Tutorials
+        </a>
+        to learn CSS.
+    </p>
+
+
+</body>
+
+</html>
