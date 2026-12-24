@@ -1,0 +1,13 @@
+{
+  "name": "online-shopping-management-system",
+  "version": "1.0.0",
+  "description": "Day 8 TypeScript OOP Online Shopping Management System",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsc && node dist/main.js"
+  },
+  "keywords": ["typescript", "oop", "hcl-training"],
+  "author": "Tummuru Rishini",
+  "license": "ISC"
+}
