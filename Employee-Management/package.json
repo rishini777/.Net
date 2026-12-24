@@ -1,0 +1,13 @@
+{
+  "name": "employee-management",
+  "version": "1.0.0",
+  "description": "Day 9 TypeScript Employee Management Application with Modules and Decorators",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsc && node dist/main.js"
+  },
+  "keywords": ["typescript", "modules", "decorators", "hcl-training"],
+  "author": "Tummuru Rishini",
+  "license": "ISC"
+}
