@@ -1,0 +1,39 @@
+<section class="details-wrapper">
+  <a routerLink="/students" class="back-link">&larr; Back to Students</a>
+
+  @if (student) {
+    <div class="details-card">
+      <div class="profile-top">
+        <img [src]="student.imageUrl" [alt]="student.name" class="profile-img" />
+        <div>
+          <h2>{{ student.name }}</h2>
+          <p class="roll">{{ student.rollNumber }} &bull; {{ student.department }}</p>
+          <span class="year-badge">{{ student.year }} | CGPA: {{ student.cgpa }}</span>
+        </div>
+      </div>
+
+      <p class="bio">{{ student.bio }}</p>
+
+      <div class="info-grid">
+        <div><strong>Student ID:</strong> {{ student.id }}</div>
+        <div><strong>Email:</strong> {{ student.email }}</div>
+        <div><strong>Phone:</strong> {{ student.phone }}</div>
+        <div><strong>Department:</strong> {{ student.department }}</div>
+      </div>
+
+      <div class="skills-section">
+        <h3>Skills</h3>
+        <div class="skills-list">
+          @for (skill of student.skills; track skill) {
+            <span class="skill-chip">{{ skill }}</span>
+          }
+        </div>
+      </div>
+    </div>
+  } @else {
+    <div class="not-found">
+      <h2>Student Not Found</h2>
+      <p>No student record matches the requested ID.</p>
+    </div>
+  }
+</section>

@@ -1,0 +1,44 @@
+<section class="students-page">
+  <div class="page-header">
+    <div>
+      <h2>Students Directory</h2>
+      <p class="subtitle">
+        Showing <strong>{{ selectedDepartment }}</strong> students ({{ students.length }})
+      </p>
+    </div>
+
+    <div class="filter-bar">
+      <a
+        routerLink="/students"
+        class="filter-btn"
+        [class.active]="selectedDepartment === 'All'"
+      >All</a>
+      <a
+        routerLink="/students"
+        [queryParams]="{ department: 'CSE' }"
+        class="filter-btn"
+        [class.active]="selectedDepartment === 'CSE'"
+      >CSE</a>
+      <a
+        routerLink="/students"
+        [queryParams]="{ department: 'ECE' }"
+        class="filter-btn"
+        [class.active]="selectedDepartment === 'ECE'"
+      >ECE</a>
+      <a
+        routerLink="/students"
+        [queryParams]="{ department: 'IT' }"
+        class="filter-btn"
+        [class.active]="selectedDepartment === 'IT'"
+      >IT</a>
+    </div>
+  </div>
+
+  <div class="cards-grid">
+    @for (student of students; track student.id) {
+      <app-student-card [student]="student"></app-student-card>
+    } @empty {
+      <p class="empty-msg">No students found for department "{{ selectedDepartment }}".</p>
+    }
+  </div>
+</section>

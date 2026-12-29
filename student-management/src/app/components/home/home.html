@@ -1,0 +1,14 @@
+<section class="hero">
+  <h1>Welcome to Student Management System</h1>
+  <p>
+    Explore student profiles across CSE, ECE, and IT departments using Angular static routing,
+    dynamic routing, and query parameter filtering.
+  </p>
+  <div class="cta-group">
+    <a routerLink="/students" class="btn-primary">View All Students</a>
+    <a routerLink="/students" [queryParams]="{ department: 'CSE' }" class="btn-secondary">
+      Browse CSE
+    </a>
+    <a routerLink="/about" class="btn-secondary">About Institution</a>
+  </div>
+</section>
